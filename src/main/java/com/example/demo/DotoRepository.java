@@ -6,5 +6,4 @@ import org.springframework.stereotype.Component;
 
 // CRUD-Create Read Update Delete
 public interface DotoRepository extends JpaRepository<Doto,Long>{
-
 }
