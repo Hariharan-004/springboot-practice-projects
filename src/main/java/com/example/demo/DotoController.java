@@ -22,9 +22,9 @@ public class DotoController {
       ResponseEntity<Doto> getTodoById(@PathVariable long id)
       {
           try {
-              Doto createddoto = dotoservice.getDotoById(id);
+              Doto getDoto = dotoservice.getDotoById(id);
 
-              return new ResponseEntity<>(createddoto, HttpStatus.OK);
+              return new ResponseEntity<>(getDoto, HttpStatus.OK);
           } catch (RuntimeException exception) {
               return new ResponseEntity<>(null, HttpStatus.NOT_FOUND);
           }
